@@ -13,21 +13,45 @@
             <h1>玩家客诉画像</h1>
             <div class="info-row">
                 <div class="info-item">
-                    <span class="label">玩家 ID:</span>
+                    <span class="label">玩家IGGID:</span>
                     <span id="playerId" class="value">--</span>
                 </div>
                 <div class="info-item">
-                    <span class="label">游戏区服:</span>
-                    <span id="server" class="value">--</span>
+                    <span class="label">玩家邮箱:</span>
+                    <span id="email" class="value">--</span>
                 </div>
                 <div class="info-item">
-                    <span class="label">昵称:</span>
-                    <span id="nickname" class="value">--</span>
+                    <span class="label">所属游戏:</span>
+                    <span id="game" class="value">--</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">玩家储值:</span>
+                    <span id="recharge" class="value">--</span>
                 </div>
                 <div class="info-item">
                     <span class="label">玩家标签:</span>
                     <span id="tags" class="value tags">--</span>
                 </div>
+                <div class="info-item">
+                    <span class="label">客诉时间范围:</span>
+                    <div class="time-options">
+                        <button class="time-option" data-days="7">7天内</button>
+                        <button class="time-option" data-days="30">30天内</button>
+                        <button class="time-option" data-days="90">90天内</button>
+                        <button class="time-option" data-days="180">180天内</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 数据控制区 -->
+        <div class="control-panel">
+            <div class="data-upload">
+                <h3>上传客诉数据</h3>
+                <textarea id="dataInput" placeholder="粘贴JSON格式的客诉数据..."></textarea>
+                <button id="uploadData">上传数据</button>
+                <input type="file" id="fileInput" accept=".json">
+                <button id="loadFile">加载文件</button>
             </div>
         </div>
 
@@ -38,8 +62,8 @@
                 <span id="totalComplaints" class="value">0</span>
             </div>
             <div class="overview-item">
-                <span class="label">近 30 天客诉次数</span>
-                <span id="recentComplaints" class="value">0</span>
+                <span class="label">筛选时间内客诉次数</span>
+                <span id="filteredComplaints" class="value">0</span>
             </div>
             <div class="overview-item">
                 <span class="label">最近一次客诉时间</span>
